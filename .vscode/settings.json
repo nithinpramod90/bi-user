@@ -1,0 +1,5 @@
+{
+    "prettier.requireConfig": true,
+    "python.analysis.diagnosticSeverityOverrides": {},
+    "editor.defaultFormatter": null
+}

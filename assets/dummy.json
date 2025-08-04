@@ -1,0 +1,28 @@
+{
+"dummyData": [
+    {
+      "title": "Lifestyle",
+      "image": "assets/images/dcm-1.webp"
+    },
+    {
+      "title": "Travel",
+      "image": "assets/images/dcm-2.webp"
+    },
+    {
+      "title": "Education",
+      "image": "assets/images/dcm-3.webp"
+    },
+    {
+      "title": "Home & Living",
+      "image": "assets/images/dcm-4.webp"
+    },
+    {
+      "title": "Real Estate",
+      "image": "assets/images/dcm-5.webp"
+    },
+    {
+      "title": "Wellness",
+      "image": "assets/images/dcm-6.webp"
+    }
+  ]
+}
